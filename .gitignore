@@ -1,0 +1,36 @@
+# PlatformIO / ESP-IDF build outputs
+.pio/
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+.em_skill.json
+
+# Flash backups & compiled firmware binaries
+backups/
+*.bin
+*.elf
+*.map
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.uv/
+
+# Secrets & local environment files (keep *.example)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

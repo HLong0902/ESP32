@@ -1,0 +1,17 @@
+# Merge into ~/.hermes/config.yaml when setting up Hermes Agent on the local PC
+platforms:
+  api_server:
+    enabled: true
+    host: 127.0.0.1   # Change to 0.0.0.0 only if XiaoZhi server runs on another host/container
+    port: 8642
+  webhook:
+    enabled: true
+    extra:
+      host: 127.0.0.1
+      port: 8644
+
+# Optional: restrict tools exposed on the API server surface
+# tools:
+#   include:
+#     - execute_code
+#     - terminal

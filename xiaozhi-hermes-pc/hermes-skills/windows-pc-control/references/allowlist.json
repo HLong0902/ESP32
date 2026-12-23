@@ -1,0 +1,39 @@
+{
+  "apps": {
+    "notepad": {
+      "executable": "notepad.exe",
+      "args": []
+    },
+    "calc": {
+      "executable": "calc.exe",
+      "args": []
+    },
+    "explorer": {
+      "executable": "explorer.exe",
+      "args": []
+    },
+    "terminal": {
+      "executable": "wt.exe",
+      "fallback": "cmd.exe",
+      "args": []
+    },
+    "edge": {
+      "executable": "msedge.exe",
+      "args": []
+    },
+    "chrome": {
+      "executable": "chrome.exe",
+      "args": []
+    }
+  },
+  "browser": {
+    "allowed_schemes": ["http", "https"],
+    "search_url_template": "https://www.google.com/search?q={query}"
+  },
+  "power": {
+    "actions_requiring_confirm": ["shutdown", "restart"],
+    "default_shutdown_delay_seconds": 30,
+    "min_delay_seconds": 5,
+    "max_delay_seconds": 3600
+  }
+}

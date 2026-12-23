@@ -1,0 +1,14 @@
+# Example LLM routing snippet for xiaozhi-esp32-server (config.yaml)
+# Point XiaoZhi's LLM driver to Hermes Agent's OpenAI-compatible API server.
+
+selected_module:
+  LLM: OpenAILLM
+
+LLM:
+  OpenAILLM:
+    type: openai
+    model_name: hermes-agent
+    api_key: "replace-with-strong-random-local-secret"   # Must match API_SERVER_KEY
+    # Use http://127.0.0.1:8642/v1 if running on same host,
+    # or http://host.docker.internal:8642/v1 if xiaozhi-esp32-server runs in Docker.
+    url: "http://127.0.0.1:8642/v1"
